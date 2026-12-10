@@ -21,7 +21,7 @@
   "author": "Apache Software Foundation",
   "license": "Apache-2.0",
   "devDependencies": {
-    "@cordova/eslint-config": "^5.1.0"
+    "@cordova/eslint-config": "^6.0.1"
   },
   "dependencies": {
     "jasmine-core": "^5.9.0"
